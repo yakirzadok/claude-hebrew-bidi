@@ -23,53 +23,53 @@ Reply with only the two blocks below, exactly as written, character for characte
 
 Variant A (plain):
 
-T01 פתח את Chrome ואז היכנס ל-Settings.
+מקרה 1: פתח את Chrome ואז היכנס ל-Settings.
 
-T02 הקובץ נשמר בשם README.md.
+מקרה 2: הקובץ נשמר בשם README.md.
 
-T03 Python היא שפה טובה לכתיבת scripts.
+מקרה 3: Python היא שפה טובה לכתיבת scripts.
 
-T04 1. התקן את Claude Desktop
+מקרה 4: 1. התקן את Claude Desktop
 
-T05 הלחץ הוא 235 psi (בערך).
+מקרה 5: הלחץ הוא 235 psi (בערך).
 
-T06 הגרסה (v2.1) עובדת טוב יותר.
+מקרה 6: הגרסה (v2.1) עובדת טוב יותר.
 
-T07 האם זה עובד גם ב-Android?
+מקרה 7: האם זה עובד גם ב-Android?
 
-T08 **Claude Code** הוא כלי שורת פקודה.
+מקרה 8: **Claude Code** הוא כלי שורת פקודה.
 
-T09 הרץ npm install ואז המתן 30 שניות ל-build.
+מקרה 9: הרץ npm install ואז המתן 30 שניות ל-build.
 
-T10 ראה https://github.com/anthropics/claude-code/issues לפרטים.
+מקרה 10: ראה https://github.com/anthropics/claude-code/issues לפרטים.
 
-T11 המדריך נמצא ב-[GitHub](https://github.com) כאן.
+מקרה 11: המדריך נמצא ב-[GitHub](https://github.com) כאן.
 
-T12 - נתיב ההגדרות: Settings > Profile
+מקרה 12: - נתיב ההגדרות: Settings > Profile
 
 Variant B (marked):
 
-‫⁦T01⁩ פתח את ⁦Chrome⁩ ואז היכנס ל-⁦Settings⁩.
+‫מקרה 1: פתח את ⁦Chrome⁩ ואז היכנס ל-⁦Settings⁩.
 
-‫⁦T02⁩ הקובץ נשמר בשם ⁦README.md⁩.
+‫מקרה 2: הקובץ נשמר בשם ⁦README.md⁩.
 
-‫⁦T03⁩ ⁦Python⁩ היא שפה טובה לכתיבת ⁦scripts⁩.
+‫מקרה 3: ⁦Python⁩ היא שפה טובה לכתיבת ⁦scripts⁩.
 
-‫⁦T04⁩ 1. התקן את ⁦Claude Desktop⁩
+‫מקרה 4: 1. התקן את ⁦Claude Desktop⁩
 
-‫⁦T05⁩ הלחץ הוא ⁦235 psi⁩ (בערך).
+‫מקרה 5: הלחץ הוא ⁦235 psi⁩ (בערך).
 
-‫⁦T06⁩ הגרסה (⁦v2.1⁩) עובדת טוב יותר.
+‫מקרה 6: הגרסה (⁦v2.1⁩) עובדת טוב יותר.
 
-‫⁦T07⁩ האם זה עובד גם ב-⁦Android⁩?
+‫מקרה 7: האם זה עובד גם ב-⁦Android⁩?
 
-‫⁦T08⁩ **⁦Claude Code⁩** הוא כלי שורת פקודה.
+‫מקרה 8: **⁦Claude Code⁩** הוא כלי שורת פקודה.
 
-‫⁦T09⁩ הרץ ⁦npm install⁩ ואז המתן 30 שניות ל-⁦build⁩.
+‫מקרה 9: הרץ ⁦npm install⁩ ואז המתן 30 שניות ל-⁦build⁩.
 
-‫⁦T10⁩ ראה⁦ https://github.com/anthropics/claude-code/issues ⁩לפרטים.
+‫מקרה 10: ראה⁦ https://github.com/anthropics/claude-code/issues ⁩לפרטים.
 
-‫⁦T11⁩ המדריך נמצא ב-⁦[GitHub](https://github.com)⁩ כאן.
+‫מקרה 11: המדריך נמצא ב-⁦[GitHub](https://github.com)⁩ כאן.
 
-‫⁦T12⁩ - נתיב ההגדרות: ⁦Settings > Profile⁩
+‫מקרה 12: - נתיב ההגדרות: ⁦Settings > Profile⁩
 ----- END -----

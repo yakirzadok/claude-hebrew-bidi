@@ -1,6 +1,6 @@
 # claude-hebrew-bidi
 
-Readable mixed Hebrew/English replies in Claude: in the web app, the desktop app and the mobile app, with no browser extension.
+Readable mixed Hebrew/English replies in Claude, with no browser extension. Because the fix is in the text itself, it is meant to work in the web app, the desktop app and the mobile apps. Tested so far: web (see Results).
 
 ## The problem
 
@@ -26,15 +26,23 @@ Bare URLs get a space inside the isolate (`LRI space URL space PDI`) so the cont
 
 Unlike approaches that move every English term onto its own line, this keeps the sentence on one line.
 
+## Results so far
+
+Web (claude.ai, 2026-12-07), 12 cases, details in [tests/bidi_render_results_matrix.md](tests/bidi_render_results_matrix.md):
+
+- A Hebrew line that starts with a Hebrew word already renders correctly without any control characters: the client takes paragraph direction from the first strong character.
+- A Hebrew line whose first word is English, a number with a unit, a product name or a path becomes a left-to-right paragraph: left-aligned, with Hebrew runs and punctuation out of order. RLE fixed all 12 such lines. In technical replies this is common.
+- LRI/PDI made no visible difference in these 12 cases on the web. They are kept as a safeguard for clients with weaker BiDi handling until the desktop and mobile results are in.
+
 ## Before / after
 
-| Interface | Screenshot |
-|---|---|
-| Chrome (claude.ai) | ![Chrome](images/chrome_reply.png) |
-| Windows desktop app | ![Desktop](images/desktop_reply.png) |
-| Android app | ![Android](images/android_reply.png) |
+Web, lines whose first word is Latin - without (left) and with RLE (right):
 
-Each screenshot shows Variant A (plain) above Variant B (this method), same text. Full case-by-case results: [tests/bidi_render_results_matrix.md](tests/bidi_render_results_matrix.md). Reproduce with [tests/bidi_render_test_prompt.md](tests/bidi_render_test_prompt.md).
+| Without | With |
+|---|---|
+| ![Without](images/web_run1_latin_first_variant_A.jpg) | ![With](images/web_run1_latin_first_variant_B.jpg) |
+
+Windows desktop app and Android app: pending. Full case-by-case results: [tests/bidi_render_results_matrix.md](tests/bidi_render_results_matrix.md). Reproduce with [tests/bidi_render_test_prompt.md](tests/bidi_render_test_prompt.md).
 
 ## Install
 
