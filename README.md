@@ -28,21 +28,24 @@ Unlike approaches that move every English term onto its own line, this keeps the
 
 ## Results so far
 
-Web (claude.ai, 2026-12-07), 12 cases, details in [tests/bidi_render_results_matrix.md](tests/bidi_render_results_matrix.md):
+Web (claude.ai in Chrome and in the desktop app's built-in browser), 24 cases, 2026-12-07. Details: [tests/bidi_render_results_matrix.md](tests/bidi_render_results_matrix.md).
 
-- A Hebrew line that starts with a Hebrew word already renders correctly without any control characters: the client takes paragraph direction from the first strong character.
-- A Hebrew line whose first word is English, a number with a unit, a product name or a path becomes a left-to-right paragraph: left-aligned, with Hebrew runs and punctuation out of order. RLE fixed all 12 such lines. In technical replies this is common.
-- LRI/PDI made no visible difference in these 12 cases on the web. They are kept as a safeguard for clients with weaker BiDi handling until the desktop and mobile results are in.
+- A Hebrew line that starts with a Hebrew word already renders correctly without control characters: the client takes each paragraph's direction from its first strong character.
+- A Hebrew line whose first word is English, a product name or a path becomes a left-to-right paragraph: left-aligned, Hebrew runs and punctuation out of order. RLE fixed all 12 such lines. In technical replies this is common.
+- Numbers: without LRI/PDI a negative number shows its minus on the wrong side (`3.5-` for `-3.5`) and a range is reversed (`15%-10%` for `10%-15%`). With LRI/PDI both render correctly. Plain numbers, dates, times, phone numbers, thousands separators and dollar amounts were correct either way.
+- Dollar signs: two amounts in one line were not rendered as math, escaped or not.
 
 ## Before / after
 
-Web, lines whose first word is Latin - without (left) and with RLE (right):
+Lines whose first word is Latin - without (left) and with RLE (right):
 
 | Without | With |
 |---|---|
 | ![Without](images/web_run1_latin_first_variant_A.jpg) | ![With](images/web_run1_latin_first_variant_B.jpg) |
 
-Windows desktop app and Android app: pending. Full case-by-case results: [tests/bidi_render_results_matrix.md](tests/bidi_render_results_matrix.md). Reproduce with [tests/bidi_render_test_prompt.md](tests/bidi_render_test_prompt.md).
+Numbers - see cases 18-19 in [images/chrome_run3_dollar_numbers_variant_A.jpg](images/chrome_run3_dollar_numbers_variant_A.jpg) and [images/chrome_run3_dollar_numbers_variant_B.jpg](images/chrome_run3_dollar_numbers_variant_B.jpg).
+
+Phone: first report matches the web (lines starting with a Latin word break without RLE); full run pending. Windows desktop app chat: pending.
 
 ## Install
 
