@@ -1,0 +1,75 @@
+# BIDI render test - prompt
+
+Produced by: build_bidi_repo_files.py (claude-hebrew-bidi repo).
+Purpose: compare how Claude chat interfaces render mixed Hebrew/Latin lines,
+without (Variant A) and with (Variant B) the BIDI control characters.
+Variant B contains invisible characters: U+202B (RLE) at the start of each
+paragraph, U+2066 (LRI) ... U+2069 (PDI) around each Latin segment.
+
+## How to run (per interface: Chrome web, Windows desktop app, Android app)
+
+1. Turn off any RTL browser extension (Chrome only).
+2. Open a NEW chat. Paste everything between the BEGIN and END lines below.
+3. Screenshot the reply. Save as images/<interface>_reply.png
+   (chrome_reply.png, desktop_reply.png, android_reply.png).
+4. Fill tests/bidi_render_results_matrix.md.
+
+Known limit: the test relies on the model echoing the text unchanged.
+If Variant B looks identical to Variant A, the model may have dropped the
+invisible characters; re-run once before recording a failure.
+
+----- BEGIN (copy from the next line) -----
+Reply with only the two blocks below, exactly as written, character for character, including invisible characters. No code block, no comments.
+
+Variant A (plain):
+
+T01 פתח את Chrome ואז היכנס ל-Settings.
+
+T02 הקובץ נשמר בשם README.md.
+
+T03 Python היא שפה טובה לכתיבת scripts.
+
+T04 1. התקן את Claude Desktop
+
+T05 הלחץ הוא 235 psi (בערך).
+
+T06 הגרסה (v2.1) עובדת טוב יותר.
+
+T07 האם זה עובד גם ב-Android?
+
+T08 **Claude Code** הוא כלי שורת פקודה.
+
+T09 הרץ npm install ואז המתן 30 שניות ל-build.
+
+T10 ראה https://github.com/anthropics/claude-code/issues לפרטים.
+
+T11 המדריך נמצא ב-[GitHub](https://github.com) כאן.
+
+T12 - נתיב ההגדרות: Settings > Profile
+
+Variant B (marked):
+
+‫⁦T01⁩ פתח את ⁦Chrome⁩ ואז היכנס ל-⁦Settings⁩.
+
+‫⁦T02⁩ הקובץ נשמר בשם ⁦README.md⁩.
+
+‫⁦T03⁩ ⁦Python⁩ היא שפה טובה לכתיבת ⁦scripts⁩.
+
+‫⁦T04⁩ 1. התקן את ⁦Claude Desktop⁩
+
+‫⁦T05⁩ הלחץ הוא ⁦235 psi⁩ (בערך).
+
+‫⁦T06⁩ הגרסה (⁦v2.1⁩) עובדת טוב יותר.
+
+‫⁦T07⁩ האם זה עובד גם ב-⁦Android⁩?
+
+‫⁦T08⁩ **⁦Claude Code⁩** הוא כלי שורת פקודה.
+
+‫⁦T09⁩ הרץ ⁦npm install⁩ ואז המתן 30 שניות ל-⁦build⁩.
+
+‫⁦T10⁩ ראה⁦ https://github.com/anthropics/claude-code/issues ⁩לפרטים.
+
+‫⁦T11⁩ המדריך נמצא ב-⁦[GitHub](https://github.com)⁩ כאן.
+
+‫⁦T12⁩ - נתיב ההגדרות: ⁦Settings > Profile⁩
+----- END -----
