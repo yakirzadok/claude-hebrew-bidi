@@ -56,7 +56,7 @@ Option 2 - Instructions: paste this into Settings > Profile ("Instructions for C
 ```text
 BIDI (when replying in Hebrew):
 - Every Hebrew paragraph starts with U+202B (RLE), before any Markdown marker.
-- Wrap each Latin segment inside Hebrew text with U+2066 (LRI) ... U+2069 (PDI).
+- Wrap each Latin/number run inside Hebrew text with U+2066 (LRI) ... U+2069 (PDI); the wrap holds only that run, never Hebrew.
 - Bare URL inside Hebrew: U+2066, space, URL, space, U+2069.
 - Use only these three controls; never U+202E or U+202C.
 ```
